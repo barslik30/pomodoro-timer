@@ -39,7 +39,7 @@ This cycle helps improve **focus, productivity, and mental stamina**.
 
 ## 📸 Screenshot
 
-![Pomodoro](screenshots/tomato.png)
+![Pomodoro](app.png)
 
 ---
 
