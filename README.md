@@ -35,20 +35,11 @@ This cycle helps improve **focus, productivity, and mental stamina**.
 
 ---
 
-## ▶️ How to Run
 
-Make sure Python is installed, then run:
-
-```
-python main.py
-```
-
----
 
 ## 📸 Screenshot
 
-
-![Pomodoro](tomato.png)
+![Pomodoro](screenshots/tomato.png)
 
 ---
 
