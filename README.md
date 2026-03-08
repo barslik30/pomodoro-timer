@@ -47,7 +47,8 @@ python main.py
 
 ## 📸 Screenshot
 
-Pomodoro timer interface with tomato icon and countdown.
+
+![Pomodoro](tomato.png)
 
 ---
 
