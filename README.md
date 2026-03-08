@@ -1,34 +1,64 @@
-\# Pomodoro Timer 🍅
+# 🍅 Pomodoro Timer
 
+A simple Pomodoro Timer built with Python.
 
+This project helps you stay focused and productive by using the **Pomodoro Technique** — a time management method that breaks work into focused intervals separated by short breaks.
 
-A desktop Pomodoro timer built with Python and Tkinter.
+---
 
+## 🚀 Features
 
+* 25 minute focus sessions
+* 5 minute short breaks
+* 20 minute long break after several sessions
+* Visual countdown timer
+* Start / Reset buttons
+* Session tracking with checkmarks
 
-\## Features
+---
 
-\- Work / Break cycles
+## 🧠 How the Pomodoro Technique Works
 
-\- Countdown timer
+1. Work for **25 minutes**
+2. Take a **5 minute break**
+3. Repeat 4 times
+4. Take a **long 20 minute break**
 
-\- Session tracking with check marks
+This cycle helps improve **focus, productivity, and mental stamina**.
 
+---
 
+## 🛠 Built With
 
-\## Technologies
+* Python
+* Tkinter (GUI)
 
-\- Python
+---
 
-\- Tkinter
+## ▶️ How to Run
 
+Make sure Python is installed, then run:
 
-
-\## Run the app
-
-
-
-```bash
-
+```
 python main.py
+```
 
+---
+
+## 📸 Screenshot
+
+Pomodoro timer interface with tomato icon and countdown.
+
+---
+
+## 📌 Future Improvements
+
+* Sound notification when a session ends
+* Custom session durations
+* Dark mode
+
+---
+
+## 👨‍💻 Author
+
+Bar Pernichi
